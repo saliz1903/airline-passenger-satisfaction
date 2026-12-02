@@ -1,0 +1,26 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Raw datasets (download from Kaggle; keep sample_passengers.csv for quick demo)
+data/raw/*.csv
+!data/raw/.gitkeep
+
+# Local academic reports / slides (excluded from GitHub repo)
+docs/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
